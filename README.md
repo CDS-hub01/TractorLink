@@ -1,40 +1,149 @@
-# TractorLink 🚜
+# TractorLink 🚜 — Agricultural Equipment Hiring Platform
 
-**TractorLink** is a web platform that connects farmers with tractor owners for efficient equipment hiring. The app simplifies booking, registration, and management of tractor rental services.
+TractorLink is a frontend agricultural technology platform concept designed to connect farmers with tractor operators for equipment-hiring services.
 
-### Features
-- **User Registration**: Farmers can create accounts to access tractor services
-- **Hire Page**: Browse and request available tractors based on location + availability  
-- **Admin Dashboard**: Manage bookings, users, and tractor listings from one panel
-- **Responsive Design**: Works smoothly on desktop and mobile devices
+Built with HTML5, CSS3, and vanilla JavaScript, the project demonstrates an interactive experience for driver registration, tractor-service discovery, and driver management.
 
-### Tech Stack
-- **Frontend**: HTML5, CSS3, JavaScript ES6
-- **Styling**: Custom CSS with responsive layout
-- **No Frameworks**: Built with vanilla JS for learning + performance
+## Project Overview
 
-### Folder Structure
+The platform provides interfaces for visitors, tractor operators, and administrators. Operators can submit their information for review, while visitors can browse approved driver profiles. A demonstration admin dashboard provides controls for reviewing and managing submitted driver registrations.
+
+## Features
+
+### Homepage
+- Agricultural platform introduction.
+- Explanation of how the platform works.
+- Featured tractor operators.
+- Platform benefits and testimonials.
+- Responsive navigation.
+
+### Driver Registration
+- Driver registration form.
+- Personal and contact information collection.
+- Location and service information.
+- Experience and daily rate details.
+- Form validation and registration feedback.
+
+### Hire a Driver
+- Display approved tractor operators.
+- Filter drivers by state.
+- Filter by tractor service.
+- Driver profile information and daily rates.
+
+### Admin Dashboard
+- View registered drivers.
+- Separate pending and approved registrations.
+- Approve submitted driver registrations.
+- Remove registered drivers.
+- View registration statistics.
+
+### Interface Features
+- Light and dark themes.
+- Theme preference persistence.
+- Mobile hamburger navigation.
+- Responsive layouts.
+- Preloaded sample driver profiles.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure and forms |
+| CSS3 | Responsive styling and layouts |
+| JavaScript ES6+ | Application logic and interactions |
+| localStorage | Browser-based driver data and theme persistence |
+| Font Awesome | Interface icons |
+| Google Fonts | Typography |
+
+## Project Structure
+
+```text
 TractorLink/
-├── Tractorlink.Html    # Main landing page
-├── Register.html       # User registration form
-├── Hire.html          # Tractor listing + booking page
-├── Admin.html         # Admin dashboard
-├── Tractor.css        # Main stylesheet
-└── Tractor.js         # Core JavaScript logic
+├── index.Html       # Main landing page
+├── Register.html    # Driver registration page
+├── Hire.html        # Driver discovery and filtering
+├── Admin.html       # Demonstration admin dashboard
+├── style.css        # Main stylesheet
+├── script.js        # Application functionality
+└── README.md        # Project documentation
+```
 
-**Future Improvements**
--Backend integration with database for real bookingsUser
--authentication + login system  
--Payment gateway integration
--GPS tracking for tractor location
+## Getting Started
 
-**License**
--This project is licensed under the MIT License.
+### 1. Clone the repository
 
-**Author**
+```bash
+git clone https://github.com/CDS-hub01/TractorLink.git
+```
 
-CDS-hub01
-GitHub: @CDS-hub01
-Linkedin : https://www.linkedin.com/in/christian-sokari-53a682281
+### 2. Open the project
 
-Built as part of my JavaScript learning journey. Feedback and contributions welcome!
+Open the cloned folder in Visual Studio Code or another code editor.
+
+### 3. Run locally
+
+Use the Visual Studio Code Live Server extension or another local development server to launch the main HTML page.
+
+**Note:** The repository currently uses mixed-case HTML filenames. Use the exact filename casing when opening pages and when referencing them in links. Case-sensitive hosting environments require every link to match the actual filename exactly.
+
+## How the Application Works
+
+1. Visitors explore the TractorLink homepage.
+2. Tractor operators submit their details through the registration form.
+3. JavaScript validates the submitted information.
+4. Valid registrations are stored in browser localStorage with a pending status.
+5. The admin dashboard displays submitted registrations.
+6. The demonstration admin interface can approve or remove driver records.
+7. Approved drivers are displayed on the hiring page.
+8. Visitors can filter available drivers by state and tractor service.
+
+## Current Limitations
+
+TractorLink is a frontend-only portfolio project and is not a production-ready hiring platform.
+
+- **No backend or database:** Driver records are stored in browser localStorage.
+- **No secure user authentication:** The registration flow does not establish protected user accounts.
+- **No protected administrator access:** The admin dashboard is a frontend demonstration and does not provide server-side authentication or authorization.
+- **No complete booking workflow:** Driver discovery is implemented, but bookings are not processed through a server-backed system.
+- **No payment integration:** Payments and transactions are not processed.
+- **Browser-specific data:** Registrations and approvals are limited to the browser where they were created.
+- **No real-time location tracking:** Location information is registration data; GPS tracking is not implemented.
+
+Do not use this demonstration to store sensitive personal information or manage real customer bookings.
+
+## Future Improvements
+
+- Backend integration and database storage.
+- Secure user authentication and role-based access control.
+- Separate farmer and driver dashboards.
+- Server-backed tractor-hiring and booking workflows.
+- Payment gateway integration.
+- GPS and location-based driver discovery.
+- Booking notifications and status updates.
+- Automated tests and stronger form validation.
+
+## Learning Objectives
+
+This project demonstrates practical frontend development concepts, including:
+
+- Multi-page website development.
+- Responsive web design.
+- JavaScript DOM manipulation.
+- Form validation and event handling.
+- Array methods such as `filter()` and `map()`.
+- Browser storage with `localStorage`.
+- Dynamic content rendering.
+- Managing application state without a frontend framework.
+
+## Author
+
+**Christian Dearson Sokari**
+
+Frontend Developer | HTML, CSS & JavaScript
+
+- GitHub: [@CDS-hub01](https://github.com/CDS-hub01)
+- LinkedIn: [Christian Sokari](https://www.linkedin.com/in/christian-sokari-53a682281)
+
+---
+
+Built as part of my frontend development journey. Feedback and contributions are welcome!
